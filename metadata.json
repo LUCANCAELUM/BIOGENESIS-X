@@ -1,0 +1,6 @@
+{
+  "name": "BIOGENESIS X",
+  "description": "The operating system for living farms. Combines live weather, soil and biodiversity data with AI for clear farming guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

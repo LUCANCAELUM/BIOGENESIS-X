@@ -75,4 +75,4 @@ The weather, soil and insect sources need no account. The AI features use the fa
 
 ## Built with
 
-HTML, CSS and JavaScript, packaged for Android with Capacitor.
+Kotlin, Jetpack Compose, Material 3, Ktor, Coil, and Jetpack DataStore for native Android.
